@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+
+@layer utilities {
+  .center-flex {
+    @apply flex justify-center items-center;
+  }
+
+}
