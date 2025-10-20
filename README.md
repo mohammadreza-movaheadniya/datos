@@ -38,7 +38,7 @@ The goal of this project is to fetch data from a specific API, save it in Indexe
 ### Installation
 
 # Clone repository
-git clone https://github.com/yourusername/datos-task.git
+git clone https://github.com/mohammadreza-movaheadniya/datos-task.git
 
 # Install dependencies
 npm install
